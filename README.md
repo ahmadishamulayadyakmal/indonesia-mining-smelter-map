@@ -1,3 +1,5 @@
+Moved to https://github.com/ahmadishamulayadyakmal/critical-minerals-market/tree/main/indonesia-mining-smelter-map
+
 # Indonesia Nickel Mining & Smelter Map: Where the Ore Becomes Metal
 
 An interactive map of Indonesia's nickel mining areas, smelters, industrial
